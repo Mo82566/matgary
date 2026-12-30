@@ -1,17 +1,35 @@
-# my_app
+# Matgary
 
-A new Flutter project.
+Matgary is a Flutter shopping app for browsing products and managing a cart.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Sign in with a demo account.
+- Browse products and view product details.
+- Add products to a cart, change quantities, and remove items.
+- Save the cart on the device.
+- Review an order summary and place a simulated order.
 
-A few resources to get you started if this is your first Flutter project:
+## Tech
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Flutter and Dart, Material UI, Provider, HTTP, SharedPreferences, and Google Fonts. Product and login data use the DummyJSON API.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Architecture
+
+The app uses MVVM with Provider: screens read ViewModels, which use repository contracts and implementations. See [ARCHITECTURE.md](ARCHITECTURE.md) for details.
+
+## Run
+
+```sh
+flutter pub get
+flutter run
+```
+
+An internet connection is needed for sign-in and product data.
+
+## Demo login
+
+- Username: `emilys`
+- Password: `emilyspass`
+
+Placing an order is simulated; no real payment or order is made.
